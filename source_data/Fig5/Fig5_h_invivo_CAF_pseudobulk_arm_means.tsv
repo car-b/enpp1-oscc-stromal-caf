@@ -1,0 +1,16 @@
+cell_type	gene_label	Control	anti-PD-1	ENPP1i	Combination
+CAF_fibroblast	Ccl5	1.299	5.738	3.396	4.714
+CAF_fibroblast	Cgas	1.299	3.494	3.055	3.093
+CAF_fibroblast	Cxcl10	8.163	9.214	8.006	8.252
+CAF_fibroblast	Cxcl12	9.45	9.382	9.386	9.471
+CAF_fibroblast	Enpp1	5.686	5.321	5.389	5.148
+CAF_fibroblast	Il6	7.732	7.867	7.721	7.63
+CAF_fibroblast	Isg15	7.636	7.837	7.076	6.719
+CAF_fibroblast	Mdk	4.433	4.269	4.822	4.996
+CAF_fibroblast	Nfkbia	9.895	10.239	10.332	10.191
+CAF_fibroblast	Nt5e	2.203	4.063	3.578	3.139
+CAF_fibroblast	Sting1	6.287	6.342	5.811	5.746
+CD8_T	Cxcr4	6.319	6.297	5.751	6.786
+CD8_T	Itga4	8.617	8.304	7.903	8.097
+T_cell_CD4_CD8	Cxcr4	7.092	7.19	7.053	7.33
+T_cell_CD4_CD8	Itga4	8.348	8.44	8.251	8.394

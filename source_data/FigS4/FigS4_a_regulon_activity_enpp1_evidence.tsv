@@ -1,0 +1,6 @@
+TF	Target	weight	regulon_reported	n_genie3_regulators	n_regulons_auc	n_regulons_reported	n_motif_pruned_enpp1	r_check
+Runx1	Enpp1	0.0171928326702341		316	136	99	0	R check PASS: Bhlhe41,Creb3l2,Fhl2,Runx1,Tead1
+Bhlhe41	Enpp1	0.0115278765250963		316	136	99	0	R check PASS: Bhlhe41,Creb3l2,Fhl2,Runx1,Tead1
+Creb3l2	Enpp1	0.0100678995229445	Creb3l2_extended (17g)	316	136	99	0	R check PASS: Bhlhe41,Creb3l2,Fhl2,Runx1,Tead1
+Fhl2	Enpp1	0.0096480653386953		316	136	99	0	R check PASS: Bhlhe41,Creb3l2,Fhl2,Runx1,Tead1
+Tead1	Enpp1	0.0088703892431367	Tead1_extended (13g)	316	136	99	0	R check PASS: Bhlhe41,Creb3l2,Fhl2,Runx1,Tead1

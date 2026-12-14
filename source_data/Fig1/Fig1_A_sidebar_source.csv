@@ -1,0 +1,16 @@
+panel,cell_type_display,n_cohorts_rank1,n_cohorts_rank2,n_cohorts_annotated,mean_detection_rank_5_stromal,mean_expr_rel_5_stromal,row_order
+Fig1A,Fibroblast,4,0,5,1.4,1.0,1
+Fig1A,Dendritic cell,1,4,5,1.8,0.5141267279700998,2
+Fig1A,Endothelial,0,1,5,4.4,0.030428679140012776,3
+Fig1A,NK cell,0,1,5,4.75,0.10133359701746121,4
+Fig1A,T cell,0,0,6,4.8,0.042075772670847736,5
+Fig1A,Macrophage,0,0,5,4.8,0.027909594675543346,6
+Fig1A,Epithelial,0,0,4,5.0,0.005549730773893383,7
+Fig1A,Mast,0,0,6,6.2,0.01220793747081481,8
+Fig1A,Plasma cell,0,0,4,6.5,0.0,9
+Fig1A,pDC,0,0,4,6.5,0.0,10
+Fig1A,B cell,0,0,6,6.8,0.013039233743345391,11
+Fig1A,Malignant epithelial,0,0,1,7.0,0.04921066488511408,12
+Fig1A,Myocyte,0,0,1,9.0,0.05870222970154741,13
+Fig1A,Myeloid,1,0,1,,,14
+Fig1A,Cycling,0,0,1,,,15

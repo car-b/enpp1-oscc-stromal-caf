@@ -1,0 +1,12 @@
+phase_id: P08
+signature_version: P08_ENPP1_OSCC_MOUSE2HUMAN_v1.0.0_c65870a164e1
+frozen_at: '2026-08-10T18:07:09.131770-10:00'
+mouse_signature_frozen_before_human_outcome_testing: true
+validation_can_modify_signature: false
+ortholog_method_primary: biomaRt_2.54.0_getLDS
+ortholog_service_deviation: official_getLDS_server_failure_recorded
+ortholog_fallback: same_biomaRt_2.54.0_same_Ensembl_108_getBM_homolog_attributes_cache_from_P07
+ortholog_core_rule: Ensembl_ortholog_one2one_and_bidirectional_symbol_degree_one
+uppercase_symbol_substitution: forbidden
+coverage_adaptive_gene_selection: forbidden
+plots_created: 0

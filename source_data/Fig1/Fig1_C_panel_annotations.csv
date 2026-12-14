@@ -1,0 +1,27 @@
+panel_value,value
+CD8 all rho,0.0232690751876906
+CD8 all P,0.5965201573091607
+CD8 all n,520
+CD8 oral rho,-0.0297769099651855
+CD8 oral P,0.6427898545643427
+CD8 oral n,245
+optA fibroblast all rho,0.8084217688921074
+optA fibroblast all P,2.5396286858596594e-121
+optA fibroblast oral rho,0.8647293867615148
+optA fibroblast oral P,1.2366754533964029e-74
+optB pairs all,43
+optB P all,0.3345320329735841
+optB median diff all,0.155945089732016
+optB pairs oral,17
+optB P oral,0.7118988037109375
+optB median diff oral,-0.0742903685019328
+optB max ENPP1 plotted,4.148006708235959
+optC n high all,260
+optC n low all,260
+optC P all,0.0045520957052121
+optC cliffs delta all,0.1438165680473373
+optC n high oral,122
+optC n low oral,123
+optC P oral,0.0494900611872613
+optC cliffs delta oral,0.1452752232440357
+optC score range,-1.945 to 2.152

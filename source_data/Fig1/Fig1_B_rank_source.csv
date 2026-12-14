@@ -1,0 +1,6 @@
+cohort,expr_rank,det_rank,n_cell_types,n_patients,panel
+GSE103322,1.0,3.0,9,16,Fig1B
+GSE140042,1.0,1.0,11,7,Fig1B
+GSE164690,1.0,1.0,11,16,Fig1B
+GSE172577,1.0,1.0,11,6,Fig1B
+GSE195832,1.0,1.0,11,4,Fig1B

@@ -1,0 +1,12 @@
+comparison	n	pearson_r	pearson_ci_lo	pearson_ci_hi	pearson_p	spearman_rho	spearman_p
+ENPP1 vs ssGSEA NES (291 genes; original)	520	0.57388	0.513218	0.628837	7.05415e-47	0.622595	3.86123e-57
+ENPP1 vs mean z (291 genes, incl. ENPP1)	520	0.709884	0.664455	0.750085	6.87265e-81	0.769143	8.5971e-103
+ENPP1 vs mean z (290 genes, ENPP1 removed)	520	0.705581	0.659613	0.746291	1.62996e-79	0.766534	1.0813e-101
+mean z (291, incl. ENPP1) vs ssGSEA NES	520	0.9213	0.907179	0.933347	1.22778e-214	0.923402	1.46262e-217
+mean z (290, ENPP1 removed) vs ssGSEA NES	520	0.921975	0.90797	0.933923	1.43985e-215	0.924332	6.99704e-219
+mean z (291) vs mean z (290)	520	0.999981	0.999978	0.999984	0	0.99997	0
+[linear FPKM-UQ] ENPP1 vs mean z (291)	520	0.747272	0.706693	0.78295	5.36045e-94	0.760376	3.74286e-99
+[linear FPKM-UQ] ENPP1 vs mean z (290, ENPP1 removed)	520	0.742859	0.701693	0.779082	2.47878e-92	0.757887	3.78172e-98
+[linear FPKM-UQ] mean z (291) vs ssGSEA NES	520	0.842252	0.815312	0.865553	4.14002e-141	0.896112	7.06109e-185
+delta_r (ENPP1 removed - incl.) [paired bootstrap 2000, seed 20261028]	520	-0.00430229	-0.00513996	-0.00352785			
+ENPP1 item-rest r rank among 291 members (rank 61; member median r = 0.405; ENPP1 source_rank 249)	520	0.705581					

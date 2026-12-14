@@ -1,0 +1,13 @@
+variable,cohort,design,test,n_tumor,n_normal,median_tumor,median_normal,median_paired_diff,n_tumor_gt_normal,n_tumor_lt_normal,statistic,p,cliffs_delta,unit
+ENPP1,All HNSC,paired,"Wilcoxon signed-rank, two-sided",43,43,1.0082717379635429,0.7548875021634686,0.15594508973201604,24.0,19.0,392.0,0.33453203297358414,,log2(TPM+1)
+ENPP1,All HNSC,unpaired,"Mann-Whitney U, two-sided",520,44,0.9418105254351059,0.7633020437339035,,,,12685.5,0.23032550868789725,0.10887237762237767,log2(TPM+1)
+ENPP1,Oral cavity,paired,"Wilcoxon signed-rank, two-sided",17,17,0.9758502602711657,0.865997972602266,-0.07429036850193282,8.0,9.0,68.0,0.7118988037109375,,log2(TPM+1)
+ENPP1,Oral cavity,unpaired,"Mann-Whitney U, two-sided",245,17,0.8614790175498898,0.865997972602266,,,,2063.0,0.9498567126306133,-0.009363745498199294,log2(TPM+1)
+ENPP1,Oral cavity (broad),paired,"Wilcoxon signed-rank, two-sided",30,30,0.9060487956570036,0.8882501994205321,-0.2197615927544388,14.0,16.0,220.0,0.8078304156661034,,log2(TPM+1)
+ENPP1,Oral cavity (broad),unpaired,"Mann-Whitney U, two-sided",316,30,0.8729831271993511,0.8882501994205321,,,,4643.0,0.8537702048354922,-0.020464135021097007,log2(TPM+1)
+MCP_fibroblast,All HNSC,paired,"Wilcoxon signed-rank, two-sided",43,43,6.64847791010808,4.54878439816511,2.2090341610101607,38.0,5.0,85.0,2.8792055672965944e-07,,MCP-counter score (log2 scale)
+MCP_fibroblast,All HNSC,unpaired,"Mann-Whitney U, two-sided",520,44,6.554736486605281,4.5417025056120295,,,,18903.0,6.483971247777765e-13,0.65236013986014,MCP-counter score (log2 scale)
+MCP_fibroblast,Oral cavity,paired,"Wilcoxon signed-rank, two-sided",17,17,6.92135771168193,4.71501322765726,2.1826192931824897,16.0,1.0,13.0,0.0013427734375,,MCP-counter score (log2 scale)
+MCP_fibroblast,Oral cavity,unpaired,"Mann-Whitney U, two-sided",245,17,6.60923286228795,4.71501322765726,,,,3470.0,4.416994017055785e-06,0.666266506602641,MCP-counter score (log2 scale)
+MCP_fibroblast,Oral cavity (broad),paired,"Wilcoxon signed-rank, two-sided",30,30,6.62729632192078,4.7295106719339355,2.02296233867127,26.0,4.0,61.0,0.00018860027194023132,,MCP-counter score (log2 scale)
+MCP_fibroblast,Oral cavity (broad),unpaired,"Mann-Whitney U, two-sided",316,30,6.63536612357351,4.7295106719339355,,,,7666.0,2.3028869277081813e-08,0.6172995780590718,MCP-counter score (log2 scale)

@@ -1,0 +1,3 @@
+panel,measure,n_paired,fib_gt_mal,tie,fib_lt_mal,test,p,median_fibroblast,n_fibroblast,median_malignant,n_malignant
+Fig1B,expr,15,15,0,0,exact two-sided binomial sign test (ties dropped),6.103515625e-05,0.7125555828571428,16,0.035065334,15
+Fig1B,det,15,13,1,1,exact two-sided binomial sign test (ties dropped),0.0018310546875,0.7356136230182031,16,0.4857142857142857,15
